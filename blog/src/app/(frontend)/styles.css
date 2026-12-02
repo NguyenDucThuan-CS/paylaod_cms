@@ -1,0 +1,28 @@
+:root { font-family: system-ui, sans-serif; color-scheme: light dark; }
+body { margin: 0; }
+.blog { max-width: 720px; margin: 0 auto; padding: 48px 20px; line-height: 1.6; }
+.blog a { color: inherit; }
+.tagline { opacity: 0.7; margin-top: -12px; }
+.post-list { list-style: none; padding: 0; }
+.post-list li { border-top: 1px solid #8884; padding: 20px 0; }
+.post-list h2 { margin: 0 0 4px; }
+.cover { width: 100%; border-radius: 8px; margin: 16px 0; }
+.tags { opacity: 0.7; }
+
+/* ---------- Blocks ---------- */
+.page > section { padding: 56px max(20px, calc((100% - 960px) / 2)); }
+.block-hero { background-size: cover; background-position: center; text-align: center; padding-block: 96px !important; }
+.block-hero h1 { font-size: 2.6rem; margin: 0 0 12px; }
+.block-hero p { font-size: 1.2rem; opacity: 0.85; margin: 0; }
+.hero-dark { background-color: #111827; color: #f9fafb; }
+.hero-light { background-color: #f3f4f6; color: #111827; }
+.block-content { display: grid; gap: 32px; line-height: 1.7; }
+.block-cta { text-align: center; background: #4f46e5; color: white; }
+.block-cta p { font-size: 1.4rem; margin: 0 0 20px; }
+.block-cta .buttons { display: flex; gap: 12px; justify-content: center; }
+.btn { padding: 10px 22px; border-radius: 6px; text-decoration: none; font-weight: 600; }
+.btn-primary { background: white; color: #4f46e5; }
+.btn-secondary { border: 2px solid white; color: white; }
+.block-recent .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.card { border: 1px solid #8884; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; }
+.card h3 { margin: 0 0 8px; }
